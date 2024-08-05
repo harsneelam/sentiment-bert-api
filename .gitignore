@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+models/bert_sentiment/
+data/*.csv
+results/
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.ipynb_checkpoints
